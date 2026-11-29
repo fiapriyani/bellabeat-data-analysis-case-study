@@ -29,3 +29,10 @@ env/
 # macOS files
 **/.DS_Store
 **/.localized
+
+# Old visualizations - keep locally, exclude from GitHub
+/comparison_stacked_bar_chart_refined.png
+/comparison_stacked_bar_chart_top10.png
+/sleep_record_completeness.png
+/sleep_record_completeness_bar_chart.png
+/sleep_records_100_percent_stacked_bar_chart.png
